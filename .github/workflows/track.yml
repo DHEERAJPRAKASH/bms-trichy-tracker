@@ -2,7 +2,7 @@ name: Track BMS Trichy Dec 24
 
 on:
   schedule:
-    - cron: "*/15 * * * *"  # runs every 15 minutes
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
     inputs:
       test_alert:
